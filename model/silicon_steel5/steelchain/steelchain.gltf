@@ -1,0 +1,358 @@
+{
+	"asset": {
+		"generator": "SOLIDWORKSGLTF",
+		"version" : "2.0"
+	},
+"extensionsUsed": [ "KHR_lights_punctual", "Solidworks_custom_properties", "KHR_draco_mesh_compression"],
+"extensionsRequired": [ "KHR_draco_mesh_compression" ],
+	"scene" : 0,
+	"scenes": [
+		{
+			"name": "Default - Display State-1",
+			"nodes": [
+				0, 1]
+		}
+	],
+	"nodes": [
+		{
+			"matrix": [
+				-0.996676,					0.0103076,					-0.0808067,					0,
+				0.0040889,					0.997042,					0.076749,					0,
+				0.0813588,					0.0761635,					-0.993771,					0,
+				0.292106,					0.291183,					-3.13223,					1
+			]
+			,"camera": 0
+			,"name": "current"		}
+,
+		{
+			"children": [
+				2, 3, 4, 5
+			]
+			,"name": "钢链"		}
+,
+		{
+			"matrix": [
+				1,					0,					0,					0,
+				0,					-1,					0,					0,
+				0,					0,					-1,					0,
+				-3.51707e-06,					-0.147746,					1.81793e-34,					1
+			]
+			,"mesh": 0
+			,"name": "钢链弯-4"		}
+,
+		{
+			"matrix": [
+				1,					0,					0,					0,
+				0,					1,					0,					0,
+				0,					0,					1,					0,
+				-3.51707e-06,					0.147746,					1.81793e-34,					1
+			]
+			,"mesh": 1
+			,"name": "钢链弯-3"		}
+,
+		{
+			"matrix": [
+				1,					0,					0,					0,
+				0,					1,					0,					0,
+				0,					0,					1,					0,
+				0.04775,					0,					0,					1
+			]
+			,"mesh": 2
+			,"name": "钢链竖-2"		}
+,
+		{
+			"matrix": [
+				1,					0,					0,					0,
+				0,					1,					0,					0,
+				0,					0,					1,					0,
+				-0.04775,					0,					0,					1
+			]
+			,"mesh": 3
+			,"name": "钢链竖-1"		}
+	],
+	"cameras": [
+		{
+			"type": "orthographic",
+			"orthographic" : {
+				"xmag": 1,
+				"ymag" : 1,
+				"zfar" : 100,
+				"znear" : 0.01
+			}
+		}
+	],
+	"meshes" : [
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+					"POSITION" : 1,
+					"NORMAL" : 2,
+					"TEXCOORD_0" : 3
+					},
+					"indices" : 0,
+					"mode": 4,
+					"material" : 1
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 0,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+					"POSITION" : 5,
+					"NORMAL" : 6,
+					"TEXCOORD_0" : 7
+					},
+					"indices" : 4,
+					"mode": 4,
+					"material" : 1
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 1,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+					"POSITION" : 9,
+					"NORMAL" : 10,
+					"TEXCOORD_0" : 11
+					},
+					"indices" : 8,
+					"mode": 4,
+					"material" : 2
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 2,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+					"POSITION" : 13,
+					"NORMAL" : 14,
+					"TEXCOORD_0" : 15
+					},
+					"indices" : 12,
+					"mode": 4,
+					"material" : 2
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 3,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				}
+			]
+		}
+	],
+	"accessors" : [
+			{
+				"componentType" : 5123
+				,"count" : 11760
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 2042
+				,"type" : "VEC3"
+				,"min" : [-5.77464812e-02, -4.77464832e-02, -9.99999978e-03]
+				,"max" : [5.77464812e-02, 9.99999978e-03, 9.99999978e-03]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 2042
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 2042
+				,"type" : "VEC2"
+			},
+			{
+				"componentType" : 5123
+				,"count" : 11760
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 2042
+				,"type" : "VEC3"
+				,"min" : [-5.77464812e-02, -4.77464832e-02, -9.99999978e-03]
+				,"max" : [5.77464812e-02, 9.99999978e-03, 9.99999978e-03]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 2042
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 2042
+				,"type" : "VEC2"
+			},
+			{
+				"componentType" : 5123
+				,"count" : 408
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 138
+				,"type" : "VEC3"
+				,"min" : [-9.95734148e-03, -1.00000001e-01, -9.99999978e-03]
+				,"max" : [9.95734148e-03, 1.00000001e-01, 9.99999978e-03]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 138
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 138
+				,"type" : "VEC2"
+			},
+			{
+				"componentType" : 5123
+				,"count" : 408
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 138
+				,"type" : "VEC3"
+				,"min" : [-9.95734148e-03, -1.00000001e-01, -9.99999978e-03]
+				,"max" : [9.95734148e-03, 1.00000001e-01, 9.99999978e-03]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 138
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 138
+				,"type" : "VEC2"
+			}
+	],
+	"materials": [
+			{
+				"pbrMetallicRoughness": {
+					"baseColorFactor": [
+						0.498039, 0.498039, 0.498039, 1
+					]
+					,"metallicFactor": 0
+					,"roughnessFactor": 1
+				}
+			},
+			{
+				"name": "polished beech 2d-1"
+				,"pbrMetallicRoughness": {
+					"baseColorTexture": {
+						"index": 0
+					}
+					,"baseColorFactor": [
+						1, 1, 1, 1
+					]
+					,"metallicFactor": 0
+					,"roughnessFactor": 0.19
+				}
+			},
+			{
+				"name": "polished beech 2d"
+				,"pbrMetallicRoughness": {
+					"baseColorTexture": {
+						"index": 0
+					}
+					,"baseColorFactor": [
+						1, 1, 1, 1
+					]
+					,"metallicFactor": 0
+					,"roughnessFactor": 0.19
+				}
+			}
+	],
+	"textures": [
+			{
+				"sampler": 0,
+				"source": 0,
+				"name": "polished beech.jpg"
+			}
+	],
+	"images": [
+			{
+				"uri": "polished beech.jpg"
+			}
+	],
+	"samplers": [
+			{
+				"magFilter": 9729,
+				"minFilter" : 9729,
+				"wrapS" : 10497,
+				"wrapT" : 10497,
+				"name": "DefaultSampler"
+			}
+	],
+	"bufferViews" : [
+			{
+				"buffer": 0
+				,"byteOffset" : 0
+				,"byteLength" : 7752
+			},
+			{
+				"buffer": 0
+				,"byteOffset" : 7752
+				,"byteLength" : 7752
+			},
+			{
+				"buffer": 0
+				,"byteOffset" : 15504
+				,"byteLength" : 736
+			},
+			{
+				"buffer": 0
+				,"byteOffset" : 16240
+				,"byteLength" : 736
+			}
+	],
+	"buffers" : [
+			{
+				"byteLength": 16976
+				,"uri" : "data.bin"
+			}
+	]
+}

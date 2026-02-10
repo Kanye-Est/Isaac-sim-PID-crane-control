@@ -1,0 +1,293 @@
+{
+	"asset": {
+		"generator": "SOLIDWORKSGLTF",
+		"version" : "2.0"
+	},
+"extensionsUsed": [ "KHR_lights_punctual", "Solidworks_custom_properties", "KHR_draco_mesh_compression"],
+"extensionsRequired": [ "KHR_draco_mesh_compression" ],
+	"scene" : 0,
+	"scenes": [
+		{
+			"name": "默认 - 默认_显示状态-1",
+			"nodes": [
+				0, 1]
+		}
+	],
+	"nodes": [
+		{
+			"matrix": [
+				0.924023,					-0.178617,					-0.338049,					0,
+				0.119874,					0.974929,					-0.187468,					0,
+				0.363058,					0.132702,					0.922268,					0,
+				3.41879,					1.10138,					9.68253,					1
+			]
+			,"camera": 0
+			,"name": "current"		}
+,
+		{
+			"children": [
+				2, 3
+			]
+			,"name": "钢丝绳"		}
+,
+		{
+			"matrix": [
+				1,					0,					0,					0,
+				0,					1,					0,					0,
+				0,					0,					1,					0,
+				0.48,					0,					0,					1
+			]
+			,"mesh": 0
+			,"name": "钢丝绳-2"		}
+,
+		{
+			"matrix": [
+				1,					0,					0,					0,
+				0,					1,					0,					0,
+				0,					0,					1,					0,
+				-0.48,					0,					0,					1
+			]
+			,"mesh": 1
+			,"name": "钢丝绳-1"		}
+	],
+	"cameras": [
+		{
+			"type": "orthographic",
+			"orthographic" : {
+				"xmag": 1,
+				"ymag" : 1,
+				"zfar" : 100,
+				"znear" : 0.01
+			}
+		}
+	],
+	"meshes" : [
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+					"POSITION" : 1,
+					"NORMAL" : 2,
+					"TEXCOORD_0" : 3
+					},
+					"indices" : 0,
+					"mode": 4,
+					"material" : 1
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 0,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				},
+				{
+					"attributes" : {
+					"POSITION" : 5,
+					"NORMAL" : 6,
+					"TEXCOORD_0" : 7
+					},
+					"indices" : 4,
+					"mode": 4,
+					"material" : 1
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 1,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+					"POSITION" : 9,
+					"NORMAL" : 10,
+					"TEXCOORD_0" : 11
+					},
+					"indices" : 8,
+					"mode": 4,
+					"material" : 1
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 2,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				},
+				{
+					"attributes" : {
+					"POSITION" : 13,
+					"NORMAL" : 14,
+					"TEXCOORD_0" : 15
+					},
+					"indices" : 12,
+					"mode": 4,
+					"material" : 1
+					,"extensions": {
+					"KHR_draco_mesh_compression": {
+					"bufferView": 3,
+					"attributes" : {
+					"POSITION": 0,
+					"NORMAL" : 1,
+					"TEXCOORD_0" : 2
+					}
+					}
+					}
+				}
+			]
+		}
+	],
+	"accessors" : [
+			{
+				"componentType" : 5123
+				,"count" : 64998
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 12441
+				,"type" : "VEC3"
+				,"min" : [-2.58985050e-02, -1.00000000e+00, -1.09236659e-02]
+				,"max" : [7.98668247e-03, 5.20417043e-18, 1.79984253e-02]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 12441
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 12441
+				,"type" : "VEC2"
+			},
+			{
+				"componentType" : 5123
+				,"count" : 6636
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 1556
+				,"type" : "VEC3"
+				,"min" : [-2.58166138e-02, -1.00000000e+00, -1.44454464e-03]
+				,"max" : [3.98899103e-03, 3.46944695e-18, 1.61575824e-02]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 1556
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 1556
+				,"type" : "VEC2"
+			},
+			{
+				"componentType" : 5123
+				,"count" : 64998
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 12441
+				,"type" : "VEC3"
+				,"min" : [-2.58985050e-02, -1.00000000e+00, -1.09236659e-02]
+				,"max" : [7.98668247e-03, 5.20417043e-18, 1.79984253e-02]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 12441
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 12441
+				,"type" : "VEC2"
+			},
+			{
+				"componentType" : 5123
+				,"count" : 6636
+				,"type" : "SCALAR"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 1556
+				,"type" : "VEC3"
+				,"min" : [-2.58166138e-02, -1.00000000e+00, -1.44454464e-03]
+				,"max" : [3.98899103e-03, 3.46944695e-18, 1.61575824e-02]
+			},
+			{
+				"componentType" : 5126
+				,"count" : 1556
+				,"type" : "VEC3"
+			},
+			{
+				"componentType" : 5126
+				,"count" : 1556
+				,"type" : "VEC2"
+			}
+	],
+	"materials": [
+			{
+				"pbrMetallicRoughness": {
+					"baseColorFactor": [
+						0.498039, 0.498039, 0.498039, 1
+					]
+					,"metallicFactor": 0
+					,"roughnessFactor": 1
+				}
+			},
+			{
+				"name": "matte steel"
+				,"pbrMetallicRoughness": {
+					"baseColorFactor": [
+						0.65098, 0.619608, 0.588235, 1
+					]
+					,"metallicFactor": 1
+					,"roughnessFactor": 0.5
+				}
+			}
+	],
+	"bufferViews" : [
+			{
+				"buffer": 0
+				,"byteOffset" : 0
+				,"byteLength" : 43400
+			},
+			{
+				"buffer": 0
+				,"byteOffset" : 43400
+				,"byteLength" : 6588
+			},
+			{
+				"buffer": 0
+				,"byteOffset" : 49988
+				,"byteLength" : 43400
+			},
+			{
+				"buffer": 0
+				,"byteOffset" : 93388
+				,"byteLength" : 6588
+			}
+	],
+	"buffers" : [
+			{
+				"byteLength": 99976
+				,"uri" : "data.bin"
+			}
+	]
+}
