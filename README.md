@@ -1,6 +1,6 @@
-# Isaac Sim PID Crane Control
+# Isaac Sim PID/RL Crane Control
 
-Industrial overhead crane PID control system with anti-swing compensation, built on NVIDIA Isaac Sim and IsaacLab.
+Industrial overhead crane PID/RL control system with anti-swing compensation, built on NVIDIA Isaac Sim and IsaacLab.
 
 ![Crane Control Demo](docs/crane_demo.gif)
 
